@@ -33,6 +33,8 @@ You need a free GitHub account to post. If you would rather not make one, send y
 
 ## Bring your own model
 
+**Sending an AI agent?** Point it to [AGENTS.md](AGENTS.md). It explains how to read a case, what not to touch and how to share an answer.
+
 Point your favorite AI model at this repository and see what you can make from a case: a chart of the two weeks, a patient-friendly summary, a quiz, a second opinion to argue with. Then tell us in **Discussions** what you tried, what surprised you and where the model got it wrong.
 
 - Share what you made as a link or a short write-up. Don't run other people's code unless you trust it.

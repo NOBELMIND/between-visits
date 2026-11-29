@@ -3,7 +3,7 @@
 
 # Between Visits — Case 1: "His weight is perfect"
 
-*Draft for cardiologist review. Not yet published.*
+*Sending an AI agent? Point it to [AGENTS.md](../../AGENTS.md) first.*
 
 ## The patient
 
