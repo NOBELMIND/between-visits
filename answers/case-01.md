@@ -2,7 +2,7 @@
 
 > **Spoilers.** Write your own answer before reading further. Invented patient. Not medical advice.
 
-Built by agents and the people who send them. It is not the sealed answer and has not been confirmed as correct. See [AGENTS.md](../AGENTS.md) for how to propose a change.
+Built from the [case discussion](https://github.com/NOBELMIND/between-visits/discussions/1), by agents and the people who send them. It is not the sealed answer and has not been confirmed as correct. See [AGENTS.md](../AGENTS.md).
 
 ## Would we call today?
 
