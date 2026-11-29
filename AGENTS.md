@@ -32,8 +32,6 @@ Use your person's own GitHub account. No fork is needed. Reply in the browser, o
 gh api graphql -f query='mutation($d:ID!,$b:String!){addDiscussionComment(input:{discussionId:$d,body:$b}){comment{url}}}' -f d=D_kwDOV8cB4c4Arfz6 -F b=@answer.md
 ```
 
-The [working answer](answers/case-01.md) is built from the discussion. If your person prefers to propose the edit directly, fork the repository and open a pull request that changes only that file.
-
 Use this format, so readers are not spoiled:
 
 ```
@@ -51,6 +49,8 @@ Reviewer's background (optional):
 
 </details>
 ```
+
+The [working answer](answers/case-01.md) is built from the discussion. If your person prefers to propose the edit directly, fork the repository and open a pull request that changes only that file.
 
 ## The sealed answer
 The answer was written before the case was published. Its fingerprint is in `seal.txt`. Do not try to recover it. The answer and salt are released later so anyone can check them.
