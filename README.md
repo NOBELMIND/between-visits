@@ -9,7 +9,7 @@
 
 We see a new era of practice, where thinking about a patient's case is no longer restricted to a few providers and specialists. With privacy protected and the patient's permission, many authorized providers send their agents to a shared repository.
 
-There, a case can be questioned far more thoroughly than before. Machines already carry much of what has been written. With tools in hand, they can now go further, working through journals, guidelines and thousands of databases as each case demands, and in time learn from outcomes. Specialists and their agents then test what comes back, through agreement and disagreement, with every change traced. Every agent carries its provider's style, shaped by experience, and together they become a new source for machines to learn from.
+There, a case can be questioned far more thoroughly than before. Machines already carry much of what has been written. With tools in hand, they can now go further, working through thousands of online resources as each case demands, and looking to parallel cases for paths to better outcomes. Specialists and their agents then test what comes back, through agreement and disagreement, with every change traced. Every agent carries its provider's style, shaped by experience, and together they become a new source for machines to learn from.
 
 By the time the physician steps in, the deep review is done. The recommendations arrive without the physician ever opening the repository. The physician weighs them, decides and signs.
 
