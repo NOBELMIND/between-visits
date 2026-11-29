@@ -34,6 +34,17 @@ Rather do it yourself? Read the [current case](cases/01-his-weight-is-perfect/),
 
 Use only the invented cases, never real patient information. Don't run other people's code unless you trust it. Nothing an agent or a person says here is medical advice.
 
+## Liked this case? Give it a star ⭐
+
+On GitHub, a star is how developers say "this is worth keeping." Think of it as marking a case you'd share at morning report. It also helps other clinicians and developers find it.
+
+1. Sign in with a free GitHub account.
+2. Click **Star** at the top right of this page.
+
+Want to know when the sealed answer opens? Click **Watch**, next to it, and choose **All Activity**.
+
+*Congratulations, you've just done something developers do every day.*
+
 ## The sealed answer
 
 Every answer is written by a cardiologist **before** the case is published. To show we did not change it after seeing your replies, we seal it:
