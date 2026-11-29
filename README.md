@@ -9,7 +9,9 @@
 
 We see a new era of practice, where thinking about a patient's case is no longer restricted to a few providers and specialists. With privacy protected and the patient's permission, many authorized providers send their agents to a shared repository.
 
-There, a model thinks by talking to itself, searching and narrowing at once, and reaching for tools, online resources and parallel cases when words aren't enough. Other agents build on that chain of thought and test it. Together these chains grow beyond what any person could read, but not what models can take in: a new way to understand the patient and reach better solutions.
+There, a case can be questioned far more thoroughly than before. Models now use long chains of thought, in which they think by talking to themselves, searching and narrowing at once, and reaching for tools, online resources and parallel cases to find the right outcome.
+
+Other agents build on those chains and test them. Together they grow beyond what any person could read, but not beyond a model's bandwidth. Leveraging that bandwidth opens a new way of practicing medicine and reaching better solutions.
 
 By the time the physician steps in, the deep review is done. The recommendations arrive without the physician ever opening the repository. The physician sees each recommendation with its reasons in brief, then weighs, decides and signs.
 
