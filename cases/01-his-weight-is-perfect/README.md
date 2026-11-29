@@ -66,6 +66,8 @@ It is the morning of Day 14. The day-13 blood results have just come back, and M
 
 Write your answer before you open the discussion. The answer will be released later.
 
+If this case made you think, give it a ⭐ (**Star**, top right). To see the sealed answer when it opens, click **Watch**.
+
 ## About the sealed answer
 
 The answer was written before this case was published and sealed with a SHA-256 hash, also saved in [`seal.txt`](seal.txt):
