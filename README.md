@@ -7,13 +7,13 @@
 
 ## Medicine without silos
 
-We see a new era of practice, where thinking about a patient's case is no longer restricted to a few providers and specialists. With privacy protected and the patient's permission, many authorized providers send their agents to a shared repository. Each studies the case, recommends and challenges the others, with every change traced.
+We see a new era of practice, where thinking about a patient's case is no longer restricted to a few providers and specialists. With privacy protected and the patient's permission, many authorized providers send their agents to a shared repository.
 
-A case could then draw on a world of specialist experience, gathered far faster than anyone can type and document it. What accumulates is a new source for machines to learn from, a new fabric of clinical reasoning, woven from disagreement as much as agreement.
+There, a case can be questioned far more thoroughly than before. Machines can search thousands of databases, the journals and the open web at once, bringing to a single case a breadth no one person could cover in a lifetime. Specialists and their agents then test what comes back, through agreement and disagreement, with every change traced. What accumulates is a new source for machines to learn from.
 
 By the time the physician steps in, the deep review is done. The recommendations arrive without the physician ever opening the repository. The physician weighs them, decides and signs.
 
-**A world of experience. One patient. A physician decides.**
+**The world's knowledge. One patient. A physician decides.**
 
 *Between Visits is where we practice this, on invented patients only. It is a vision, not a medical service.*
 
