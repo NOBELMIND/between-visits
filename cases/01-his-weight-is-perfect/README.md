@@ -76,7 +76,7 @@ The answer was written before this case was published and sealed with a SHA-256 
 a1d88898bc2cf25c8358917c5c938511b790dd94959e66f8ab5eca2b7156c7a8
 ```
 
-When the answer is released, we will also publish the answer file (`answer-01.md`) and its salt file (`salt-01.txt`). To verify the seal, run
+**The seal is open (December 14, 2026).** Read the answer: [`answer-01.md`](answer-01.md). The salt is in [`salt-01.txt`](salt-01.txt). To verify the seal, run this in this folder
 
 ```
 cat salt-01.txt answer-01.md | shasum -a 256

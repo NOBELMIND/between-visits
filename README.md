@@ -71,7 +71,7 @@ This is where we keep score of the work, not the applause. Each case gets a rele
 
 | Case | Title | Status | Answer |
 |---|---|---|---|
-| 1 | [His weight is perfect](cases/01-his-weight-is-perfect/) | Open | Sealed |
+| 1 | [His weight is perfect](cases/01-his-weight-is-perfect/) | Open | [Opened](cases/01-his-weight-is-perfect/answer-01.md) |
 
 ## Credit
 
